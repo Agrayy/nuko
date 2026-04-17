@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Services Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>MAZINA CONSULTANT</h1>
+            <p data-lang="header-tagline">Your Trusted Partner in Finance</p>
+        </div>
+        <div class="header-controls">
+            <button class="toggle-btn" id="darkModeToggle">🌙 Dark Mode</button>
+            <select class="language-select" id="languageSelect">
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+            </select>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#home" data-lang="nav-home">Home</a></li>
+            <li><a href="#services" data-lang="nav-services">Services</a></li>
+            <li><a href="#about" data-lang="nav-about">About Us</a></li>
+            <li><a href="#contact" data-lang="nav-contact">Contact</a></li>
+            <li><a href="#faq" data-lang="nav-faq">FAQ</a></li>
+        </ul>
+    </nav>
+    <section id="home" class="hero">
+        <h2 data-lang="hero-title">Welcome to Our Portfolio</h2>
+        <p data-lang="hero-subtitle">Expert financial advice and services tailored to your needs.</p>
+        <a href="#contact" class="hero-button" data-lang="hero-button">Get In Touch</a>
+        <div class="hero-images">
+            <img src="https://via.placeholder.com/300x200?text=Office" alt="Office Image">
+            <img src="https://via.placeholder.com/300x200?text=Team" alt="Team Image">
+        </div>
+    </section>
+    <section id="services">
+        <h2 data-lang="services-title">Our Services</h2>
+        <div class="services">
+            <div class="service">
+                <h3 data-lang="service-1">Financial Advice</h3>
+                <p data-lang="service-1-desc">Personalized financial planning and investment strategies.</p>
+            </div>
+            <div class="service">
+                <h3 data-lang="service-2">Property Management</h3>
+                <p data-lang="service-2-desc">Efficient management of your real estate investments.</p>
+            </div>
+            <div class="service">
+                <h3 data-lang="service-3">Taxes</h3>
+                <p data-lang="service-3-desc">Comprehensive tax preparation and advisory services.</p>
+            </div>
+            <div class="service">
+                <h3 data-lang="service-4">Financial Training</h3>
+                <p data-lang="service-4-desc">Educational programs to enhance your financial knowledge.</p>
+            </div>
+            <div class="service">
+                <h3 data-lang="service-5">Audit</h3>
+                <p data-lang="service-5-desc">Comprehensive audit services to ensure compliance and accuracy.</p>
+            </div>
+            <div class="service">
+                <h3 data-lang="service-6">Accounting</h3>
+                <p data-lang="service-6-desc">Comprehensive accounting services to manage your finances effectively.</p>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <h2 data-lang="about-title">About Us</h2>
+        <p data-lang="about-desc">We are a team of experienced professionals dedicated to providing top-notch financial and accounting services. We are the right people to keep you stress free from taxes, audits and your assets' management. We are also certified by the Rwanda Revenue Authority(RRA) which makes us trust-worthy. </p>
+        <h3 data-lang="team-title">Our Team</h3>
+        <ul>
+            <li>MAZINA Emmanuel - CEO & Managing Director</li>
+            <li>Maman Chouette - Financial Advisor</li>
+            <li>MAZINA Davina - Property Manager</li>
+        </ul>
+        <h3>Address</h3>
+        <p>KIGARAMA- UMUCYO</p>
+        <p>KK820, Kigali, Rwanda</p>
+    </section>
+    <section id="contact" class="contact-info">
+        <h2 data-lang="contact-title">Contact Us</h2>
+        <div class="contact-list">
+            <div class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <div>
+                    <p class="contact-label" data-lang="contact-email-label">Email:</p>
+                    <a href="mailto:emmaruti@yahoo.fr">emmaruti@yahoo.fr</a>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon">📱</span>
+                <div>
+                    <p class="contact-label" data-lang="contact-phone-label">Phone:</p>
+                    <a href="https://wa.me/250788306820">+250 788306820</a>
+                </div>
+            </div>
+        </div>
+        <p data-lang="contact-address">P.O BOX: 980 Kigali - RWANDA</p>
+        <a href="appointment.html" class="hero-button" data-lang="appointment-link" style="margin-top:1rem; display:inline-block;">Schedule an Appointment</a>
+    </section>
+    <section id="faq" class="faq">
+        <h2 data-lang="faq-title">Frequently Asked Questions</h2>
+        <div class="faq-item">
+            <button class="faq-question" data-lang="faq-q1">What services do you offer?</button>
+            <div class="faq-answer" data-lang="faq-a1">We offer financial advice, property management, tax services, and financial training.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question" data-lang="faq-q2">How can I contact you?</button>
+            <div class="faq-answer" data-lang="faq-a2">You can reach us via email at info@financialservices.com or by phone at (123) 456-7890.</div>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question" data-lang="faq-q3">Do you provide training programs?</button>
+            <div class="faq-answer" data-lang="faq-a3">Yes, we offer comprehensive financial training programs to help you build your knowledge.</div>
+        </div>
+    </section>
+    <footer>
+        <p data-lang="footer-text">© 2026 Financial Services Company. All rights reserved.</p>
+    </footer>
+    <script>
+        // Dark Mode Toggle
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const htmlElement = document.documentElement;
+        
+        // Load dark mode preference
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            document.body.classList.add('dark-mode');
+            darkModeToggle.textContent = '☀️ Light Mode';
+        }
+        
+        darkModeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            if (document.body.classList.contains('dark-mode')) {
+                localStorage.setItem('darkMode', 'enabled');
+                darkModeToggle.textContent = '☀️ Light Mode';
+            } else {
+                localStorage.setItem('darkMode', 'disabled');
+                darkModeToggle.textContent = '🌙 Dark Mode';
+            }
+        });
+
+        // Language Translations
+        const translations = {
+            en: {
+                'nav-home': 'Home',
+                'nav-services': 'Services',
+                'nav-about': 'About Us',
+                'nav-contact': 'Contact',
+                'nav-faq': 'FAQ',
+                'hero-title': 'Welcome to Our Portfolio',
+                'hero-subtitle': 'Expert financial advice and services tailored to your needs.',
+                'hero-button': 'Get In Touch',
+                'services-title': 'Our Services',
+                'service-1': 'Financial Advice',
+                'service-1-desc': 'Personalized financial planning and investment strategies.',
+                'service-2': 'Property Management',
+                'service-2-desc': 'Efficient management of your real estate investments.',
+                'service-3': 'Taxes',
+                'service-3-desc': 'Comprehensive tax preparation and advisory services.',
+                'service-4': 'Financial Training',
+                'service-4-desc': 'Educational programs to enhance your financial knowledge.',
+                'service-5': 'Audit',
+                'service-5-desc': 'Comprehensive audit services to ensure compliance and accuracy.',
+                'service-6': 'Accounting',
+                'service-6-desc': 'Comprehensive accounting services to manage your finances effectively.',
+                'about-title': 'About Us',
+                'about-desc': 'We are a team of experienced professionals dedicated to providing top-notch financial services.',
+                'team-title': 'Our Team',
+                'contact-title': 'Contact Us',
+                'contact-email-label': 'Email:',
+                'contact-phone-label': 'Phone:',
+                'contact-address': 'P.O BOX: 980 Kigali - RWANDA',
+                'appointment-link': 'Schedule an Appointment',
+                'footer-text': '© 2026 Financial Services Company. All rights reserved.',
+                'faq-title': 'Frequently Asked Questions',
+                'faq-q1': 'What services do you offer?',
+                'faq-a1': 'We offer financial advice, property management, tax services, and financial training.',
+                'faq-q2': 'How can I contact you?',
+                'faq-a2': 'You can reach us via email at <a href="mailto:emmaruti@yahoo.fr">emmaruti@yahoo.fr</a> or by phone at <a href="https://wa.me/250788306820">+250 788306820</a>.',
+                'faq-q3': 'Do you provide training programs?',
+                'faq-a3': 'Yes, we offer comprehensive financial training programs to help you build your knowledge.'
+            },
+            fr: {
+                'nav-home': 'Accueil',
+                'nav-services': 'Services',
+                'nav-about': 'À propos de nous',
+                'nav-contact': 'Contactez-nous',
+                'nav-faq': 'FAQ',
+                'hero-title': 'Bienvenue dans notre portefeuille',
+                'hero-subtitle': 'Des conseils financiers et des services d\'experts adaptés à vos besoins.',
+                'services-title': 'Nos services',
+                'service-1': 'Conseil financier',
+                'service-1-desc': 'Planification financière personnalisée et stratégies d\'investissement.',
+                'service-2': 'Gestion immobilière',
+                'service-2-desc': 'Gestion efficace de vos investissements immobiliers.',
+                'service-3': 'Taxes',
+                'service-3-desc': 'Services complets de préparation et de conseil en matière fiscale.',
+                'service-4': 'Formation financière',
+                'service-4-desc': 'Programmes éducatifs pour améliorer vos connaissances financières.',
+                'service-5': 'Audit',
+                'service-5-desc': 'Services complets d\'audit pour assurer conformité et précision.',
+                'service-6': 'Comptabilité',
+                'service-6-desc': 'Services de comptabilité complets pour gérer efficacement vos finances.',
+                'about-title': 'À propos de nous',
+                'about-desc': 'Nous sommes une équipe de professionnels expérimentés dédiés à la fourniture de services financiers de première classe.',
+                'team-title': 'Notre équipe',
+                'contact-title': 'Contactez-nous',
+                'contact-email-label': 'E-mail:',
+                'contact-phone-label': 'Téléphone:',
+                'contact-address': 'P.O BOX : 980 Kigali - RWANDA',
+                'appointment-link': 'Planifier un rendez-vous',
+                'footer-text': '© 2026 Financial Services Company. Tous droits réservés.',
+                'faq-title': 'Questions fréquemment posées',
+                'faq-q1': 'Quels services offrez-vous?',
+                'faq-a1': 'Nous offrons des conseils financiers, la gestion immobilière, les services fiscaux et la formation financière.',
+                'faq-q2': 'Comment puis-je vous contacter?',
+                'faq-a2': 'Vous pouvez nous contacter par email à <a href="mailto:emmaruti@yahoo.fr">emmaruti@yahoo.fr</a> ou par téléphone au <a href="https://wa.me/250788306820">+250 788306820</a>.',
+                'faq-q3': 'Proposez-vous des programmes de formation?',
+                'faq-a3': 'Oui, nous proposons des programmes de formation financière complets pour vous aider à renforcer vos connaissances.'
+            }
+        };
+
+        // Language Selector
+        const languageSelect = document.getElementById('languageSelect');
+        const htmlTranslationKeys = new Set(['faq-a2']);
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedLanguage = localStorage.getItem('language') || 'en';
+            const selectedLanguage = translations[savedLanguage] ? savedLanguage : 'en';
+            languageSelect.value = selectedLanguage;
+            changeLanguage(selectedLanguage);
+
+            languageSelect.addEventListener('change', (e) => {
+                changeLanguage(e.target.value);
+            });
+        });
+
+        function changeLanguage(lang) {
+            if (!translations[lang]) {
+                lang = 'en';
+            }
+            localStorage.setItem('language', lang);
+            htmlElement.lang = lang;
+            document.querySelectorAll('[data-lang]').forEach(element => {
+                const key = element.getAttribute('data-lang');
+                if (translations[lang] && Object.prototype.hasOwnProperty.call(translations[lang], key)) {
+                    if (htmlTranslationKeys.has(key)) {
+                        element.innerHTML = translations[lang][key];
+                    } else {
+                        element.textContent = translations[lang][key];
+                    }
+                }
+            });
+        }
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+            });
+        });
+    </script>
+</body>
+</html>
